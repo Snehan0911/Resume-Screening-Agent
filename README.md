@@ -1,4 +1,4 @@
-# 🚀 Resume Screening Agent: Collaborative Multi-Agent AI System
+# 🚀 Resume Screening Agent: Collaborative Multi-Agent AI System  
 
 [![CI/CD Pipeline](https://github.com/Snehan0911/Resume-Screening-Agent/actions/workflows/ci.yml/badge.svg)](https://github.com/Snehan0911/Resume-Screening-Agent/actions/workflows/ci.yml)
 [![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://resume-screening-agent-kjzscaefcqf2sf5dxj6gha.streamlit.app/)
